@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Build/cache
+build/
+dist/
+.cache/
+.ipynb_checkpoints/
+
+# Experiment outputs and data
+outputs_*/
+outputs_fsa*/
+outputs/
+output/
+runs/
+wandb/
+tb/
+pre/
+pth/
+weights/
+pretrained/
+datasets/
+data/
+
+# Model/export artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.engine
+*.zip
+
+# Logs/temp
+*.log
+*.tmp
+*.bak
+.DS_Store
